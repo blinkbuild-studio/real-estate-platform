@@ -1,0 +1,14 @@
+// Material palette shared by the light baker and the website. c = colour, t = texture, s = texture size in metres.
+export const MATS = {
+  paint: { c: '#f1ebdf', r: .92 }, accent: { c: '#c9c3b2', r: .92 }, navy: { c: '#22375f', r: .85 }, ceil: { c: '#f7f4ee', r: .95 }, cap: { c: '#23262d', r: .8 },
+  ext: { c: '#e3d5bc', r: .88, n: 'stucco_n', s: 1.6, ns: .35 }, extDark: { c: '#3c3f46', r: .7 }, clad: { c: '#ffffff', t: 'cladding', s: 1.05, r: .6 }, soffit: { c: '#f2c9a0', t: 'cladding', s: 1.05, r: .6 },
+  tile: { c: '#ffffff', t: 'tile', s: 1.2, r: .22 }, wood: { c: '#ffffff', t: 'wood', s: 1.7, r: .42 }, btile: { c: '#e6e2d8', t: 'tile', s: .9, r: .2 }, bdark: { c: '#8c98a0', t: 'tile', s: .9, r: .25 }, deck: { c: '#d8b08c', t: 'tile', s: 1.2, r: .6 },
+  walnut: { c: '#ffffff', t: 'walnut', s: 1, r: .45 }, oak: { c: '#e2c39c', t: 'wood', s: 2.4, r: .5 }, door: { c: '#c98d5c', t: 'walnut', s: 1.4, r: .45 }, white: { c: '#f4f2ed', r: .35 }, cream: { c: '#e4d9c5', r: .5 },
+  linen: { c: '#f3efe6', r: .95, n: 'weave_n', s: .25, ns: .5 }, sofa: { c: '#b7a78f', r: .95, n: 'weave_n', s: .22, ns: .8 }, blue: { c: '#33507e', r: .95, n: 'weave_n', s: .22, ns: .8 }, gold: { c: '#c79a45', r: .9, n: 'weave_n', s: .2, ns: .6 }, sage: { c: '#7d8c74', r: .95, n: 'weave_n', s: .22, ns: .8 },
+  rug: { c: '#d5cabb', r: 1, n: 'weave_n', s: .12, ns: 1.2 }, rug2: { c: '#8c97a8', r: 1, n: 'weave_n', s: .12, ns: 1.2 }, curtain: { c: '#e2d8c6', r: .95, side: 2 }, granite: { c: '#26272b', r: .18 }, ceramic: { c: '#fafaf7', r: .1 },
+  steel: { c: '#b9bdc1', r: .28, m: 1 }, brass: { c: '#c9a45c', r: .3, m: 1 }, black: { c: '#1b1c1f', r: .45 }, metal: { c: '#2b2d31', r: .5, m: .5 }, screen: { c: '#08090b', r: .08 }, lamp: { c: '#fff1d6', r: .6, e: 1 }, light: { c: '#fff4e0', r: .6, e: 2.2 },
+  leaf: { c: '#ffffff', t: 'plant', r: .7, side: 2, cut: .4, raw: 1 }, pot: { c: '#e9e4da', r: .6 }, terra: { c: '#a8653f', r: .8 }, art1: { c: '#ffffff', t: 'art1', r: .8, raw: 1 }, art2: { c: '#ffffff', t: 'art2', r: .8, raw: 1 }, mirror: { c: '#cfd6da', r: .05, m: 1 },
+  conc: { c: '#c9c4ba', r: .9, n: 'stucco_n', s: 2, ns: .3 }, paver: { c: '#ffffff', t: 'paver', s: 1.6, r: .85 }, asphalt: { c: '#ffffff', t: 'asphalt', s: 5, r: .95 }, grass: { c: '#ffffff', t: 'grass', s: 2.5, r: 1 }, soil: { c: '#ffffff', t: 'soil', s: 4, r: 1 }, stone: { c: '#55565b', r: .6, n: 'stucco_n', s: 1, ns: .6 },
+  mark: { c: '#e9e6da', r: .8 }, terrace: { c: '#d3c6b0', t: 'tile', s: 1.2, r: .7 },
+};
+export const ALB = { tile: '#ddd6c8', wood: '#9c7448', walnut: '#6a4029', oak: '#a98a63', door: '#855233', clad: '#84492a', soffit: '#a5673f', btile: '#d8d2c5', bdark: '#7c868c', deck: '#c19c7a', leaf: '#4c7a35', art1: '#a09a88', art2: '#b59a80', paver: '#a8a39a', asphalt: '#545457', grass: '#5b7434', soil: '#a18f70', terrace: '#c2b7a3' };
