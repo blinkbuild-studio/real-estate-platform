@@ -1,4 +1,4 @@
-Urban Heights 3D website: third-party assets
+3D real estate website demo by blinkbuild.studio: third-party assets
 
 Furniture and plant models (adapted: simplified, recoloured and re-textured)
   Glam Velvet Sofa, (c) 2021 Wayfair, LLC, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode
@@ -10,4 +10,4 @@ Trees: generated with EZ-Tree by Daniel Greenheck, MIT licence, https://github.c
 3D engine: three.js, MIT licence, https://threejs.org
 Fonts: Marcellus and Albert Sans, SIL Open Font License 1.1
 
-Logos, elevation picture, floor plan, specifications and site photograph: SS Construction.
+Logo: blinkbuild.studio.

@@ -1,4 +1,4 @@
-// Typical floor of Urban Heights, traced from the project brochure. Units are feet: x = east, z = south.
+// Typical floor of the demo building. Units are feet: x = east, z = south.
 export const FT = 0.3048, CX = 27.2, CZ = 44.2, FH = 3.05, CLEAR = 2.9, FLOORS = 4;
 export const M = (x, z) => [(x - CX) * FT, (z - CZ) * FT];
 const r = (id, name, dim, type, ...rect) => ({ id, name, dim, type, rect });

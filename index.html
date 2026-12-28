@@ -3,38 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Urban Heights by SS Construction, Bhopal</title>
-<meta name="description" content="Urban Heights (SS Tower) by SS Construction. 1, 2 and 3 BHK flats at Kumar Pura, Chiklod Road, Jhangirabad, Bhopal. Turn the building in 3D, open any floor and walk through the flats.">
+<title>blinkbuild.studio | 3D Real Estate Website Demo</title>
+<meta name="description" content="An interactive 3D real estate website demo by blinkbuild.studio. Turn the building, open any floor and walk through the flats.">
 <meta name="theme-color" content="#0a1f4d">
-<meta property="og:title" content="Urban Heights by SS Construction, Bhopal">
-<meta property="og:description" content="1, 2 and 3 BHK flats in Jhangirabad. See the building in 3D and walk through every flat.">
+<meta property="og:title" content="3D Real Estate Website Demo by blinkbuild.studio">
+<meta property="og:description" content="See a building in 3D, open any floor and walk through every flat.">
 <meta property="og:image" content="./a/share.jpg">
-<link rel="icon" href="./a/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./a/favicon.png" type="image/png">
 <link rel="preload" href="./a/marcellus.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
 <a class="skip" href="#overview">Skip to project details</a>
 <header class="top" id="top">
-  <a class="brand" href="#top" aria-label="SS Construction, home"><img src="./a/ss-logo.svg" alt="" width="40" height="43"><span>SS Construction<small>Building trust, building future</small></span></a>
-  <nav aria-label="Main"><a href="#overview">Project</a><a href="#flats">Flats</a><a href="#specifications">Specifications</a><a href="#gallery">Gallery</a><a href="#location">Location</a><a href="#about">About</a></nav>
-  <a class="btn gold" href="#contact">Book a site visit</a>
+  <a class="brand" href="#top" aria-label="blinkbuild.studio, home"><img src="./a/logo.webp" alt="" width="44" height="44" style="border-radius:50%"><span>blinkbuild.studio<small>3D real estate website demo</small></span></a>
+  <nav aria-label="Main"><a href="#overview">Project</a><a href="#flats">Flats</a><a href="#specifications">Specifications</a><a href="#gallery">Gallery</a><a href="#about">About</a></nav>
+  <a class="btn gold" href="#contact">Contact us</a>
 </header>
-<section class="stage" id="stage" aria-label="Urban Heights in 3D">
-  <canvas id="gl" aria-label="3D model of Urban Heights. Drag to look around." tabindex="-1"></canvas>
+<section class="stage" id="stage" aria-label="Building in 3D">
+  <canvas id="gl" aria-label="3D model of the building. Drag to look around." tabindex="-1"></canvas>
   <div class="labels" id="labels"></div>
   <div class="hero" id="hero">
-    <h1>Urban Heights</h1>
-    <p class="lead">1, 2 and 3 BHK flats in Jhangirabad, Bhopal. Booking is open.</p>
-    <div class="row"><button class="btn gold big" id="enter"></button><a class="btn glass big" id="heroWa" target="_blank" rel="noopener"></a></div>
-    <p class="fine">Turn the building, open any floor and walk through the flats.</p>
+    <h1>See every home in 3D</h1>
+    <p class="lead">An interactive 3D website for builders and developers, by blinkbuild.studio.</p>
+    <div class="row"><button class="btn gold big" id="enter"></button><a class="btn glass big" id="heroWa"></a></div>
+    <p class="fine">This is a demo. The building, flats, prices and availability are samples, not a real offer.</p>
   </div>
   <aside class="panel" id="panel" aria-live="polite" aria-label="Details"></aside>
   <div class="bar" id="bar"><button class="pill dark" id="back"></button><div class="time" id="time"><div class="presets" role="group" aria-label="Light"></div><label><span class="vh">Time of day</span><input type="range" min="6" max="21" step="0.05" value="10.2" id="hour"><output id="clock">10:10 am</output></label></div><div class="acts"><button class="pill" id="full"></button><button class="pill" id="help">How to use</button><button class="pill gold" id="enq">Enquire</button></div></div>
   <div class="dock" id="dock" role="group" aria-label="Where to go"></div>
   <div class="joy" id="joy" aria-hidden="true"><i></i></div>
   <p class="hint" id="hint" role="status"></p><div class="tip" id="tip" hidden></div>
-  <div class="load" id="load"><img src="./a/ss-logo.svg" alt="SS Construction Builder" width="150" height="160"><div class="track"><i id="prog"></i></div><p id="loadTxt">Preparing the 3D building</p></div>
+  <div class="load" id="load"><img src="./a/logo.webp" alt="blinkbuild.studio" width="140" height="140" style="border-radius:50%"><div class="track"><i id="prog"></i></div><p id="loadTxt">Preparing the 3D building</p></div>
 </section>
 <main id="page"></main>
 <footer id="foot"></footer>
